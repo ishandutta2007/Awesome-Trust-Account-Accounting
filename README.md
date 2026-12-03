@@ -1,6 +1,14 @@
-# Awesome-Trust-Account-Accounting
+![Awesome Trust Account Accounting Banner](./assets/banner.svg)
 
-## Top Trust Account Accounting Tools Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# ⚖️ Awesome-Trust-Account-Accounting
+
+## 🏛️ Top Trust Account Accounting Tools Ecosystem
 
 
 
@@ -28,221 +36,131 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
 
-- [How to Contribute](#how-to-contribute)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 
-- [Disclaimer](#disclaimer)
+- [🤝 How to Contribute](#-how-to-contribute)
 
+- [📈 Star History](#-star-history)
 
+- [💖 Support](#-support)
 
-## SaaS/Hosted Platforms
-
-
-
-- **[Xero (Trust Account Accounting)](https://xero.com)**  
-
-  Cloud accounting platform supporting dedicated client trust ledgers, bank feeds, reconciliation, and legal practice integrations for managing trust funds.
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-- **[Clio (Clio Accounting & Clio Manage)](https://clio.com)**  
+## 📊 Sector Overview & Market Dynamics
 
-  Cloud-based legal practice management and accounting suite offering built-in IOLTA trust accounting, automated three-way reconciliation, and evergreen retainers.
+The specialized legal billing and trust accounting software sector sits in the **$2B+ multi-billion-dollar range** (within the broader $30B–$50B+ global accounting software market), growing at roughly 7%–14% CAGR as firms transition from spreadsheets to cloud compliance. Structurally, the market is **moderately to highly fragmented** across regional and jurisdiction-specific bar regulations, though **moderately consolidated** at the top end where major cloud legal practice management suites (like Clio and PE-backed portfolios such as 8am and ProfitSolv) bundle native IOLTA trust accounting.
 
+## ☁️ SaaS/Hosted Platforms
 
-
-- **[CosmoLex](https://cosmolex.com)**  
-
-  All-in-one legal practice management, billing, and built-in trust accounting software designed for strict bar compliance without needing separate accounting tools.
-
-
-
-- **[LeanLaw](https://leanlaw.co)**  
-
-  Legal accounting and timekeeping software built on QuickBooks Online featuring automated trust workflows, matter-level sub-ledgers, and three-way reconciliation.
-
-
-
-- **[TrustBooks](https://trustbooks.com)**  
-
-  Dedicated trust accounting software built specifically for law firms to simplify client ledger tracking, deposits/disbursements, and three-way reconciliations.
-
-
-
-- **[Soluno](https://soluno.legal)**  
-
-  Cloud legal accounting and billing platform offering multi-currency trust management, three-way bank reconciliation, and compliance reporting.
-
-
-
-- **[PracticePanther](https://practicepanther.com)**  
-
-  Legal case management platform featuring integrated IOLTA trust accounting, client ledger tracking, trust payment links, and accounting sync.
-
-
-
-- **[MyCase](https://mycase.com)**  
-
-  Cloud-based legal practice management software offering built-in trust accounting, retainer management, automated invoicing, and three-way reconciliation reports.
-
-
-
-- **[Smokeball](https://smokeball.com)**  
-
-  Legal productivity and practice management platform with integrated trust and general accounting, automatic time tracking, and matter-level trust ledgers.
-
-
-
-- **[Rocket Matter](https://rocketmatter.com)**  
-
-  Cloud legal practice management and time-and-billing software supporting trust accounting, evergreen retainers, and automated compliance reporting.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Xero (Trust Account Accounting)](https://xero.com)** | Cloud accounting platform supporting dedicated client trust ledgers, bank feeds, reconciliation, and legal practice integrations for managing trust funds. | **$10–$27/mo** (Early/Simple); Growing $59/mo; Established $97/mo | **30-day free trial** (full access, no credit card required) | **~$12.5B–$13.5B** market cap (NZ$2.75B / ~$1.6B–$1.7B USD annual revenue) |
+| **[Clio (Clio Accounting & Clio Manage)](https://clio.com)** | Cloud-based legal practice management and accounting suite offering built-in IOLTA trust accounting, automated three-way reconciliation, and evergreen retainers. | **$49/user/mo** (Starter, billed annually) | **7-day free trial** (no credit card required) | **$5B valuation** ($500M+ ARR) |
+| **[MyCase](https://mycase.com)** | Cloud-based legal practice management software offering built-in trust accounting, retainer management, automated invoicing, and three-way reconciliation reports. | **$50/user/mo** (Basic, billed annually; $60/mo monthly) | **10-day free trial** (full access, no credit card required) | **$193M** acquisition valuation (2020; part of 8am/AffiniPay, >$20M est. rev) |
+| **[Smokeball](https://smokeball.com)** | Legal productivity and practice management platform with integrated trust and general accounting, automatic time tracking, and matter-level trust ledgers. | **$49/user/mo** (Bill plan) | **Free trial on request** via guided demo (no self-serve free tier) | **AUD $205M valuation** (~$15M–$50M est. annual revenue) |
+| **[PracticePanther](https://practicepanther.com)** | Legal case management platform featuring integrated IOLTA trust accounting, client ledger tracking, trust payment links, and accounting sync. | **$49/user/mo** (Solo, billed annually; $59/mo monthly) | **7-day free trial** (unlimited access, no credit card); rolls over to free-for-life Solo tier (3 clients, 3 cases) | **~$9M–$16M+** est. annual revenue (PE-backed under Paradigm) |
+| **[LeanLaw](https://leanlaw.co)** | Legal accounting and timekeeping software built on QuickBooks Online featuring automated trust workflows, matter-level sub-ledgers, and three-way reconciliation. | **$55/user/mo** (Core plan) | **7-day free trial** (no credit card required, includes onboarding support) | **~$2.2M–$2.4M** est. ARR |
+| **[CosmoLex](https://cosmolex.com)** | All-in-one legal practice management, billing, and built-in trust accounting software designed for strict bar compliance without needing separate accounting tools. | **$49/user/mo** (Launch, billed annually) | **10-day free trial** (no credit card required) | Undisclosed standalone (PE-backed subsidiary under ProfitSolv) |
+| **[Rocket Matter](https://rocketmatter.com)** | Cloud legal practice management and time-and-billing software supporting trust accounting, evergreen retainers, and automated compliance reporting. | **$49/user/mo** (Essentials, billed annually) | **7–10-day free trial** (full access, no credit card required) | Undisclosed standalone (PE-backed subsidiary under ProfitSolv) |
+| **[Soluno](https://soluno.legal)** | Cloud legal accounting and billing platform offering multi-currency trust management, three-way bank reconciliation, and compliance reporting. | **$71–$79/user/mo** (quote-based, volume discounts) | **Guided demo / custom trial** on request (no self-serve free tier) | Undisclosed standalone (acquired by Actionstep / Serent Capital) |
+| **[TrustBooks](https://trustbooks.com)** | Dedicated trust accounting software built specifically for law firms to simplify client ledger tracking, deposits/disbursements, and three-way reconciliations. | **$59/mo** (Trust Only, 1 user; +$10/mo per extra user) | **14-day free trial** (full access, no credit card required) | Undisclosed (privately held / bootstrapped) |
 
 
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
+Sorted by GitHub star count (descending):
 
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Workflow automation platform used for automating low-retainer alerts, bank statement ingestion, and three-way reconciliation notifications.
 
-- **[Odoo (Accounting & Legal Practice Modules)](https://github.com)**  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Open-source data exploration and visualization platform for auditable financial reporting and anomaly detection across segregated fiduciary ledgers.
 
+- **[Odoo (Accounting & Legal Practice Modules)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP featuring full double-entry bookkeeping, analytical sub-ledgers, automated bank reconciliation, and strict journal segregation for client trust accounts.
 
-
-
-- **[ERPNext (Frappe Accounting)](https://github.com)**  
-
-  Comprehensive open-source ERP with multi-account general ledgers, party-level sub-accounting, automated bank statement reconciliation, and immutable audit trails.
-
-
-
-- **[Akaunting](https://github.com)**  
-
-  Free, open-source online accounting software built on Laravel supporting multi-account tracking, client/vendor sub-ledgers, bank feeds, and role-based permissions.
-
-
-
-- **[Bigcapital](https://github.com)**  
-
-  Modern open-source double-entry accounting and financial management application offering real-time ledgers, multi-currency accounts, and bank reconciliation.
-
-
-
-- **[GnuCash](https://github.com)**  
-
-  Established open-source double-entry accounting software supporting hierarchical liability/trust sub-accounts per client, scheduled transactions, and strict reconciliation.
-
-
-
-- **[Firefly III](https://github.com)**  
-
-  Self-hosted open-source double-entry financial manager featuring segregated asset/liability accounts, rule-based transaction tagging, and audit reporting.
-
-
-
-- **[Ledger](https://github.com)**  
-
-  Command-line double-entry plain-text accounting system ideal for verifiable, Git-versioned client trust sub-ledgers and deterministic balance assertions.
-
-
-
-- **[hledger](https://github.com)**  
-
-  Fast, cross-platform plain-text accounting tool supporting multi-currency sub-accounts, balance assertions, web/terminal UIs, and auditable trust reporting.
-
-
-
-- **[Beancount](https://github.com)**  
-
-  Double-entry plain-text accounting language with strict programmatic validation rules and Fava web UI for tracking segregated client retainers and escrow balances.
-
-
-
-- **[TigerBeetle](https://github.com)**  
-
-  High-performance, mission-critical open-source financial accounting database engineered for strict double-entry immutability, multi-account transfers, and zero-error ledgers.
-
-
-
-- **[Formance Ledger (Numary)](https://github.com)**  
-
-  Open-source programmable double-entry financial ledger built for multi-wallet, escrow, and segregated client fund tracking with complete audit history.
-
-
-
-- **[Blnk](https://github.com)**  
-
-  Open-source financial ledger engine designed for fintech and escrow workflows, enabling isolated client balances, atomic transfers, and automated reconciliation.
-
-
-
-- **[Medici](https://github.com)**  
-
-  Open-source double-entry accounting system for Node.js/MongoDB supporting hierarchical sub-accounts, atomic journal entries, and programmatic balance checks.
-
-
-
-- **[Invoice Ninja](https://github.com)**  
-
-  Open-source invoicing, client portal, and payment platform supporting client credits/retainers, partial payments, and ledger exports.
-
-
-
-- **[Crater](https://github.com)**  
-
-  Self-hosted open-source invoicing and expense tracking app adaptable for managing client retainer balances, trust disbursements, and payment receipts.
-
-
-
-- **[Kimai](https://github.com)**  
-
-  Open-source time-tracking and matter/project billing platform used by legal and professional service firms to track billable hours before drawing down trust retainers.
-
-
-
-- **[OpenLaw / Docassemble](https://github.com)**  
-
-  Open-source expert system for guided legal interviews and automated assembly of retainer agreements, trust disbursement authorizations, and closing statements.
-
-
-
-- **[Paperless-ngx](https://github.com)**  
-
-  Self-hosted open-source document management system with OCR for archiving bank statements, cancelled checks, deposit slips, and three-way reconciliation packets.
-
-
-
-- **[DocuSeal](https://github.com)**  
-
-  Open-source document signing platform for capturing verifiable client signatures on fee agreements, retainer replenishment notices, and escrow release forms.
-
-
-
-- **[Metabase](https://github.com)**  
-
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source business intelligence platform used to build automated three-way reconciliation dashboards comparing bank balances, trust book balances, and client sub-ledgers.
 
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+  Self-hosted open-source document management system with OCR for archiving bank statements, cancelled checks, deposit slips, and three-way reconciliation packets.
 
+- **[ERPNext (Frappe Accounting)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Comprehensive open-source ERP with multi-account general ledgers, party-level sub-accounting, automated bank statement reconciliation, and immutable audit trails.
 
-### Additional Strong Open-Source Options
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+  Local-first, privacy-focused open-source financial management tool supporting envelope-style fund segregation, bank sync, and reconciliation.
 
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+  Self-hosted open-source double-entry financial manager featuring segregated asset/liability accounts, rule-based transaction tagging, and audit reporting.
 
+- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+  Open-source document signing platform for capturing verifiable client signatures on fee agreements, retainer replenishment notices, and escrow release forms.
 
-- **[Dolibarr ERP & CRM](https://github.com)** for lightweight SMB accounting, segregated bank accounts, client/matter tracking, and financial reporting.
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+  High-performance, mission-critical open-source financial accounting database engineered for strict double-entry immutability, multi-account transfers, and zero-error ledgers.
 
-- **[LedgerSMB](https://github.com)** for PostgreSQL-backed double-entry ERP and accounting with strict separation of duties and audit controls.
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+  Open-source invoicing, client portal, and payment platform supporting client credits/retainers, partial payments, and ledger exports.
 
-- **[Fava](https://github.com)** as a rich web interface for exploring Beancount double-entry client trust accounts, balance sheets, and transaction journals.
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting software built on Laravel supporting multi-account tracking, client/vendor sub-ledgers, bank feeds, and role-based permissions.
 
-- **[n8n](https://github.com)** for automating low-retainer alerts, bank statement ingestion, and three-way reconciliation notifications.
+- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+  Self-hosted open-source invoicing and expense tracking app adaptable for managing client retainer balances, trust disbursements, and payment receipts.
 
-- **[Apache Superset](https://github.com)** for auditable financial reporting and anomaly detection across segregated fiduciary ledgers.
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+  Lightweight SMB accounting and ERP suite supporting segregated bank accounts, client/matter tracking, and financial reporting.
+
+- **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+  Double-entry plain-text accounting language with strict programmatic validation rules for tracking segregated client retainers and escrow balances.
+
+- **[Ledger](https://github.com/ledger/ledger)** [![GitHub stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers)  
+  Command-line double-entry plain-text accounting system ideal for verifiable, Git-versioned client trust sub-ledgers and deterministic balance assertions.
+
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Open-source subscription billing and payments platform with multi-tenant account ledgers, invoicing, and payment gateway integrations.
+
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  Open-source time-tracking and matter/project billing platform used by legal and professional service firms to track billable hours before drawing down trust retainers.
+
+- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+  Fast, cross-platform plain-text accounting tool supporting multi-currency sub-accounts, balance assertions, web/terminal UIs, and auditable trust reporting.
+
+- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
+  Established open-source double-entry accounting software supporting hierarchical liability/trust sub-accounts per client, scheduled transactions, and strict reconciliation.
+
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+  Modern open-source double-entry accounting and financial management application offering real-time ledgers, multi-currency accounts, and bank reconciliation.
+
+- **[Fava](https://github.com/beancount/fava)** [![GitHub stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
+  Rich web interface for exploring Beancount double-entry client trust accounts, balance sheets, and transaction journals.
+
+- **[Formance Ledger (Numary)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+  Open-source programmable double-entry financial ledger built for multi-wallet, escrow, and segregated client fund tracking with complete audit history.
+
+- **[Docassemble](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+  Open-source expert system for guided legal interviews and automated assembly of retainer agreements, trust disbursement authorizations, and closing statements.
+
+- **[Blnk](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+  Open-source financial ledger engine designed for fintech and escrow workflows, enabling isolated client balances, atomic transfers, and automated reconciliation.
+
+- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
+  PostgreSQL-backed double-entry ERP and accounting system with strict separation of duties and audit controls.
+
+- **[Medici](https://github.com/flash-oss/medici)** [![GitHub stars](https://img.shields.io/github/stars/flash-oss/medici?style=social&color=white)](https://github.com/flash-oss/medici/stargazers)  
+  Open-source double-entry accounting system for Node.js/MongoDB supporting hierarchical sub-accounts, atomic journal entries, and programmatic balance checks.
 
 
 
@@ -250,7 +168,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -268,7 +186,20 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Trust-Account-Accounting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Trust-Account-Accounting&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Trust Account Accounting**! 🙏 If you find this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with legal technologists, accountants, and fintech engineers
+
+☕ **Buy me a coffee:** [Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
+
+## ⚠️ Disclaimer
 
 
 
